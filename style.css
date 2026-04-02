@@ -1,0 +1,44 @@
+/* Color Palette & Variables */
+:root {
+    --primary: #003366;    /* Deep Blue - Trust */
+    --accent: #FFD700;     /* Gold - Visibility */
+    --bg: #F4F7F6;
+    --white: #ffffff;
+    --text: #333;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+
+body { background: var(--bg); color: var(--text); line-height: 1.6; }
+
+/* Header & Navigation - This connects your pages visually */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1rem 8%; background: var(--primary); color: var(--white);
+}
+.logo { font-size: 1.5rem; font-weight: bold; }
+.logo span { color: var(--accent); }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 20px; }
+.nav-links a { color: var(--white); text-decoration: none; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover, .active { color: var(--accent); }
+
+/* Common Layout Containers */
+.container { padding: 40px 8%; max-width: 1200px; margin: 0 auto; }
+.btn { padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; display: inline-block; border: none; cursor: pointer; }
+.btn-primary { background: var(--accent); color: var(--primary); }
+
+/* Grid for Gigs Page */
+.gig-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+.card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+
+/* Form Styling for Post Page */
+.form-box { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+input, textarea, select { width: 100%; padding: 10px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+
+/* Responsive Media Query */
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; padding: 20px; }
+    .nav-links { margin-top: 15px; flex-direction: column; text-align: center; }
+    .nav-links li { margin: 5px 0; }
+}
